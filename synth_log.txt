@@ -1,0 +1,39 @@
+2.25. Printing statistics.
+
+=== digital_controller ===
+
+   Number of wires:                  8
+   Number of wire bits:              8
+   Number of public wires:           6
+   Number of public wire bits:       6
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $_AND_                          1
+     $_ORNOT_                        1
+     $_SDFF_PP0_                     1
+
+2.26. Executing CHECK pass (checking for obvious problems).
+Checking module digital_controller...
+Found and reported 0 problems.
+
+3. Printing statistics.
+
+=== digital_controller ===
+
+   Number of wires:                  8
+   Number of wire bits:              8
+   Number of public wires:           6
+   Number of public wire bits:       6
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $_AND_                          1
+     $_ORNOT_                        1
+     $_SDFF_PP0_                     1
+
+End of script. Logfile hash: e40f3e2220, CPU: user 0.03s system 0.00s, MEM: 12.89 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 46% 1x abc (0 sec), 13% 3x read_verilog (0 sec), ...

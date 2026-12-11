@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (reset=0 enable=1 input_a=1 input_b=1),expected_output=1 after next clk edge,expected_output=1,PASS,evidence/sim_log.txt (V-T01 normal; also practice row T08)
+T02,Missing or empty input (input_b undriven/z with enable=1 input_a=1),Output is unknown (x); missing value is NOT silently replaced with 0 or 1,expected_output=x,PASS,evidence/sim_log.txt (V-T02 missing input_b)
+T03,Constraint violation (reset=1 and enable=1 asserted together with a=b=1),Reset has priority: expected_output=0,expected_output=0,PASS,evidence/sim_log.txt (V-T03 reset+enable violation; also practice row T16)
